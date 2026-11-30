@@ -1,0 +1,13 @@
+function cekScope() {
+    if (true) {
+        var a = "Saya var";
+        let b = "Saya let";
+        const c = "Saya const";
+    }
+
+    console.log(a); // Output: "Saya var" (dapat diakses di luar blok if)
+    console.log(b); // Error: b is not defined (terbatas di dalam blok if)
+    console.log(c); // Error: c is not defined (terbatas di dalam blok if)
+}
+
+cekScope();

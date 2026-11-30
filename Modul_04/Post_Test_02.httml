@@ -1,0 +1,8 @@
+// Membuat fungsi kuadrat
+function hitungKuadrat(angka) {
+    return angka * angka;
+}
+
+// Memanggil fungsi untuk angka 7
+let hasil = hitungKuadrat(7);
+console.log(hasil); // Output: 49
